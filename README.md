@@ -21,3 +21,7 @@ JavaScript syntax and isolated mission logic tested (progress, locked missions, 
 
 ## 5.3 Emotional Edition
 Same IndexedDB and backup schema (v5). Adds mission-specific congratulations, stamp impact, private letter, PNG ticket and ten-photo postcard (both unlocked only after all missions), neutral link metadata, typed RESET confirmation and non-destructive replay. Optional agadir.jpg: see PHOTO-CREDITS.md. No remote photo request; offline SVG fallback. Test iPhone PNG downloads and HEIC decoding on target device.
+
+
+## 6.0 – Usability release
+Sticky close button on dialogs, explicit return to passport after reward, close via Escape, confetti cleanup and mobile sizing. Existing IndexedDB schema unchanged. Keep your existing agadir.jpg and correct photo attribution.
