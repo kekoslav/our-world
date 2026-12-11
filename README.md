@@ -1,0 +1,15 @@
+# OUR WORLD 5.0 — The Golden Ticket
+
+Start: `python3 -m http.server 8000` in this folder; open http://localhost:8000. Deploy all files together to a free static host, e.g. GitHub Pages. No dependencies or server database.
+
+## Organizer (private gift setup)
+Tap N&K in the header after the Christmas reveal. PIN: **2612**. Change it in `index.html` (function `enterOrganizer`) before deployment if desired. This is a convenience gate, not security; the code and prize are visible in the static source. Reorder unfinished missions with arrows; the final memory stays last. Completed missions and photos are not moved. Close the dialog to exit organizer mode.
+
+## Missions
+10 sequential photo missions. Taste requires food and rating 1–10; Guardian requires 1540; language requires matching three meanings; final requires three short answers. Photos are compressed and stored locally in IndexedDB. The app checks a photo is present, not its content or location. The reward appears automatically when the tenth mission is saved, with 5.5 seconds of confetti (unless reduced-motion is enabled). The Golden Ticket can be reopened in Passport.
+
+## Storage
+Version 5 uses a separate database because the mission set has changed. Old v4 backups are not accepted; keep them separately. Export v5 backup from Album and restore on another device manually. No cross-device sync. Clearing site data may erase memories. A public static site is not private access control; do not put actual booking references or personal photos in the repository.
+
+## Test
+JavaScript syntax and isolated mission logic tested (progress, locked missions, answers, reordering, backup and reward eligibility). Test real photo uploads, offline and Safari on the intended iPhone before gifting.
