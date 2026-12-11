@@ -14,4 +14,6 @@ Version 5 uses a separate database because the mission set has changed. Old v4 b
 ## Test
 JavaScript syntax and isolated mission logic tested (progress, locked missions, answers, reordering, backup and reward eligibility). Test real photo uploads, offline and Safari on the intended iPhone before gifting.
 
-5.1: same v5 database and backups. Organizer: test mode is session-only; test mission uploads are real local entries until reset. Reward preview does not grant a reward. Reset deletes all local entries, countries and progress after confirmation. New missions open on 26 Feb 2027 17:15 UTC (scheduled arrival); organizer test mode bypasses this. Map search uses Polish labels and retains original data keys. No external dependencies.
+5.2: same v5 database and backups. Organizer: test mode is session-only; test mission uploads are real local entries until reset. Reward preview does not grant a reward. Reset deletes all local entries, countries and progress after confirmation. New missions open on 26 Feb 2027 17:15 UTC (scheduled arrival); organizer test mode bypasses this. Map search uses Polish labels and retains original data keys. No external dependencies.
+
+5.2: Three distinct illustrated gift scenes, safer reveal save, hidden upcoming mission before arrival, improved mobile spacing and reward styling. Same database and reset.
