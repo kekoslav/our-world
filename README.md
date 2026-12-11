@@ -17,3 +17,7 @@ JavaScript syntax and isolated mission logic tested (progress, locked missions, 
 5.2: same v5 database and backups. Organizer: test mode is session-only; test mission uploads are real local entries until reset. Reward preview does not grant a reward. Reset deletes all local entries, countries and progress after confirmation. New missions open on 26 Feb 2027 17:15 UTC (scheduled arrival); organizer test mode bypasses this. Map search uses Polish labels and retains original data keys. No external dependencies.
 
 5.2: Three distinct illustrated gift scenes, safer reveal save, hidden upcoming mission before arrival, improved mobile spacing and reward styling. Same database and reset.
+
+
+## 5.3 Emotional Edition
+Same IndexedDB and backup schema (v5). Adds mission-specific congratulations, stamp impact, private letter, PNG ticket and ten-photo postcard (both unlocked only after all missions), neutral link metadata, typed RESET confirmation and non-destructive replay. Optional agadir.jpg: see PHOTO-CREDITS.md. No remote photo request; offline SVG fallback. Test iPhone PNG downloads and HEIC decoding on target device.
